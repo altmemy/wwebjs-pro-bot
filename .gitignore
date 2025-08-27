@@ -1,0 +1,315 @@
+# ============================================
+# Project: WhatsApp Web.js Professional Bot
+# Generated: 2025
+# ============================================
+
+# ====================
+# Environment & Config
+# ====================
+.env
+.env.*
+!.env.example
+*.env
+config.json
+config.local.json
+secrets.json
+
+# ====================
+# Node.js
+# ====================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.npm
+.yarn-integrity
+*.tgz
+package-lock.json.backup
+
+# ====================
+# TypeScript
+# ====================
+dist/
+build/
+*.js.map
+*.d.ts.map
+tsconfig.tsbuildinfo
+.tsbuildinfo
+
+# ====================
+# WhatsApp Session Data
+# ====================
+storage/.wwebjs_auth/
+storage/.wwebjs_cache/
+storage/session-*/
+storage/RemoteAuth-*/
+.wwebjs_auth/
+.wwebjs_cache/
+session.json
+auth_info*.json
+*.data.json
+
+# ====================
+# Database & Storage
+# ====================
+storage/*.db
+storage/*.db-journal
+storage/*.db-shm
+storage/*.db-wal
+*.sqlite
+*.sqlite3
+*.db-backup
+storage/backups/
+
+# ====================
+# User Data & Privacy
+# ====================
+storage/lang-prefs.json
+storage/user-data/
+storage/media/
+storage/downloads/
+storage/temp/
+storage/logs/
+downloads/
+media/
+temp/
+
+# ====================
+# Logs & Debug
+# ====================
+logs/
+*.log
+*.log.*
+logs.txt
+debug.log
+error.log
+combined.log
+pino-pretty.log
+.pino-*/
+
+# ====================
+# IDE & Editors
+# ====================
+
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json.example
+!.vscode/tasks.json.example
+!.vscode/launch.json.example
+!.vscode/extensions.json.example
+*.code-workspace
+.history/
+
+# JetBrains IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.idea_modules/
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+*.swp
+*.swo
+*.swn
+.vim/
+Session.vim
+tags
+
+# Emacs
+*~
+\#*\#
+.\#*
+.emacs.desktop
+.emacs.desktop.lock
+
+# ====================
+# Operating System
+# ====================
+
+# macOS
+.DS_Store
+.DS_Store?
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+.directory
+.Trash-*
+.nfs*
+
+# ====================
+# Testing & Coverage
+# ====================
+coverage/
+.nyc_output/
+test-results/
+junit.xml
+*.lcov
+.coverage
+htmlcov/
+*.cover
+.hypothesis/
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.coveragerc
+
+# ====================
+# Build Tools
+# ====================
+.grunt
+.sass-cache/
+bower_components/
+.parcel-cache/
+.next/
+.nuxt/
+.vuepress/dist
+.serverless/
+.fusebox/
+.dynamodb/
+.webpack/
+.cache/
+
+# ====================
+# Package Managers
+# ====================
+.pnp
+.pnp.js
+.yarn/
+!.yarn/patches
+!.yarn/releases
+!.yarn/plugins
+!.yarn/sdks
+!.yarn/versions
+
+# ====================
+# Temporary Files
+# ====================
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+.tmp/
+
+# ====================
+# Security & Secrets
+# ====================
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+private/
+secrets/
+credentials/
+.secrets
+.credentials
+
+# ====================
+# Documentation
+# ====================
+docs/_build/
+docs/.doctrees/
+site/
+
+# ====================
+# Miscellaneous
+# ====================
+*.seed
+*.pid
+*.pid.lock
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+.env.build
+.vercel
+.turbo
+dump.rdb
+
+# ====================
+# Project Specific
+# ====================
+# Keep the storage directory but ignore its contents
+storage/*
+!storage/.gitkeep
+
+# Keep example files
+!*.example
+!*.sample
+!*.template
+
+# Monitoring and metrics
+metrics/
+monitoring/
+grafana-storage/
+
+# Docker volumes (if using Docker)
+docker-volumes/
+.docker/
+
+# Backup files
+backup/
+backups/
+*.backup
+
+# ====================
+# IMPORTANT: Never Ignore
+# ====================
+# Keep these files in version control
+!.gitignore
+!.gitkeep
+!README.md
+!LICENSE
+!package.json
+!package-lock.json
+!yarn.lock
+!pnpm-lock.yaml
+!tsconfig.json
+!nodemon.json
+!.prettierrc
+!.eslintrc*
+!.editorconfig
+!Dockerfile
+!docker-compose.yml
+!.github/
+!locales/

@@ -1,0 +1,62 @@
+{
+  "app": {
+    "name": "Pro WhatsApp Bot"
+  },
+  "errors": {
+    "unknown_command": "Unknown command: {{cmd}}. Try /help.",
+    "generic": "Something went wrong. Please try again later.",
+    "admin_only": "This command is for admins only."
+  },
+  "commands": {
+    "help": {
+      "title": "{{bot}} — Available Commands",
+      "description": "Show this help menu"
+    },
+    "ping": {
+      "description": "Health check",
+      "response": "Pong!"
+    },
+    "lang": {
+      "description": "Change chat language",
+      "missing_arg": "Please specify a language: en or ar",
+      "unsupported": "Unsupported language. Use en or ar.",
+      "set_en": "Language set to English.",
+      "set_ar": "Language set to Arabic."
+    },
+    "optin": {
+      "description": "Subscribe to broadcasts",
+      "ok": "You are subscribed to broadcast messages."
+    },
+    "optout": {
+      "description": "Unsubscribe from broadcasts",
+      "ok": "You are unsubscribed from broadcast messages."
+    },
+    "broadcast": {
+      "description": "Send a message to all subscribers (admin only)",
+      "not_allowed": "You are not allowed to broadcast.",
+      "missing_arg": "Usage: /broadcast <message>",
+      "done": "Broadcast sent to {{sent}}/{{total}} users."
+    },
+    "stats": {
+      "description": "View user statistics (admin only)"
+    },
+    "group": {
+      "description": "Manage group settings (admin only)"
+    },
+    "autoreply": {
+      "description": "Configure auto-reply system (admin only)"
+    }
+  }
+  ,
+  "auto": {
+    "greeting": "Hello! I'm here to help. Type /help to see commands.",
+    "text_ack": "Thanks for your message! I'll get back to you soon.",
+    "image_ack": "Nice photo!",
+    "video_ack": "Thanks for the video!",
+    "audio_ack": "Got your voice note!",
+    "doc_ack": "Thanks for the document!",
+    "sticker_ack": "Cool sticker!",
+    "location_ack": "Location received, thank you!",
+    "generic_ack": "Thanks!"
+  }
+}

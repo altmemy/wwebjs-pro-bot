@@ -1,0 +1,7 @@
+{
+  "watch": ["src", "locales"],
+  "ext": "ts,json",
+  "ignore": ["dist", "node_modules"],
+  "exec": "node -r ts-node/register src/index.ts"
+}
+
